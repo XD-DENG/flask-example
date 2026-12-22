@@ -1,3 +1,13 @@
+
 Flask==1.1.2
 Werkzeug==1.0.1
-markupsafe==2.0.1
+MarkupSafe==2.0.1
+Jinja2==3.0.3
+itsdangerous==2.0.1
+
+
+
+#older version 
+#Flask==1.1.2
+#Werkzeug==1.0.1
+#markupsafe==2.0.1

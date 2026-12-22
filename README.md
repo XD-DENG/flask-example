@@ -58,3 +58,52 @@ A few accounts were set for testing, like ***admin*** (password: admin), ***test
 Image private.jpg: https://commons.wikimedia.org/wiki/File:(315-365)_Locked_(6149414678).jpg
 
 Image public.jpg: https://commons.wikimedia.org/wiki/File:Drown%3F!_(131380682).jpg
+
+
+---------------------------------------------------------------------------------------------------
+
+## Docker Deployment (Cloud Intern Assignment)
+
+This section documents the Docker deployment implementation.
+
+### Steps Performed
+
+1. Forked and cloned the Flask application repository.
+2. Installed the required dependencies.
+3. Created a custom Dockerfile.
+4. Built the Docker image.
+5. Ran the Flask application inside a Docker container.
+6. Verified the application through a web browser.
+
+### Docker Commands
+
+**Build Image**
+```bash
+docker build -t flask-app .
+```
+
+**Run Container**
+```bash
+docker run -d -p 5000:5000 --name flask-container flask-app
+```
+
+**Verify Container**
+```bash
+docker ps
+```
+
+### Docker Configuration
+
+- Base Image: Python 3.8 Slim
+- Application Port: 5000
+- Image Name: flask-app
+- Container Name: flask-container
+
+### Issues and Resolutions
+
+- Jinja2 import compatibility issue: Resolved by installing Jinja2 3.0.3.
+- Itsdangerous import compatibility issue: Resolved by installing version 2.0.1.
+
+### Result
+
+Successfully built the Docker image, started the container, and verified the Flask application at `http://localhost:5000`.
